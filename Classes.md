@@ -24,7 +24,7 @@ Hello World!
 
 Create and safe a Python script called `my_script.py` with the following lines in it:
 ```
-#!/bin/python
+#!/usr/bin/python
 
 print "Hello World"
 ```
