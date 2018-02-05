@@ -22,8 +22,10 @@ Hello World!
 
 ## A Python script
 
-Create and safe a Python script called `my_script.py`:
+Create and safe a Python script called `my_script.py` with the following lines in it:
 ```
+#!/bin/python
+
 print "Hello World"
 ```
 
