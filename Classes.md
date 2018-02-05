@@ -2,7 +2,7 @@
 
 We have two options to tell Python what we want it to do:
 
-## The console
+## The Python console
 
 Start the Python console by typing `python` in a terminal window: 
 ```
@@ -20,7 +20,7 @@ Hello World!
 >>>
 ```
 
-## A script
+## A Python script
 
 Create and safe a Python script called `my_script.py`:
 ```
